@@ -1,0 +1,392 @@
+/* Start General Rules */
+
+html {
+  scroll-behavior: smooth;
+  /* I searched for this property to move from one section to another.*/
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  margin: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+div img {
+  width: 100%;
+  display: block;
+}
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+.clear {
+  clear: both;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #101828;
+}
+
+p {
+  color: #808080;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+.w-45 {
+  width: 45%;
+}
+
+.w-40 {
+  width: 40%;
+}
+
+.w-25 {
+  width: 25%;
+}
+
+.w-20 {
+  width: 20%;
+}
+
+.middle {
+  margin-inline: 3%;
+}
+
+.p-block {
+  padding-block: 50px;
+}
+
+.btn {
+  font-weight: 600;
+  padding: 20px 25px;
+  border-radius: 8px;
+  margin: 20px 10px 0 0;
+}
+
+.title {
+  text-align: center;
+}
+
+.f-h2 {
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.card {
+  padding: 20px 30px;
+  border-radius: 20px;
+}
+
+/* End General Rules */
+
+/* Start Hero Section */
+
+.hero .hero-content h1 {
+  font-size: 60px;
+  font-weight: 800;
+}
+
+.hero .hero-image img {
+  border-radius: 10px;
+}
+
+.first {
+  background-color: #101828;
+  color: #fff;
+}
+
+.second {
+  color: #101828;
+  border: 2px solid #808080;
+}
+
+/* End Hero Section */
+
+/* Start Why Choose us */
+
+.why-choose .title p,
+.contact .title p {
+  width: 60%;
+  margin: auto;
+}
+
+.why-choose .cards {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.card-one {
+  background-color: #DBEAFE;
+  border: 1px solid #98bef2;
+}
+
+.card-two {
+  background-color: #D0FAE5;
+  border: 1px solid #92f1c1;
+}
+
+.card-three {
+  background-color: #F3E8FF;
+  border: 1px solid #cfaff2;
+}
+
+.shap {
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  border-radius: 15px;
+  overflow: auto;
+  /* to avoid margin collapse */
+}
+
+.card-one .shap {
+  background-color: #155DFC;
+}
+
+.card-two .shap {
+  background-color: #009966;
+}
+
+.card-three .shap {
+  background-color: #9810FA;
+}
+
+.border-ra {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  margin: 15px auto 0;
+}
+
+.card-one .shap .border-ra,
+.card-three .shap .border-ra {
+  border-radius: 20%;
+}
+
+.card-two .shap .border-ra {
+  border-radius: 50%;
+}
+
+/* Start Benifits */
+
+.more-benifits {
+  margin-top: 80px;
+}
+
+.more-benifits .why-choose-image img {
+  border-radius: 10px;
+}
+
+.more-benifits .why-choose-content {
+  margin-left: 60px;
+}
+
+.more-benifits .why-choose-content h3 {
+  font-size: 30px;
+}
+
+.more-benifits .why-choose-content .text-benifit {
+  padding-left: 20px;
+  border-left: 4px solid #101828;
+}
+
+.more-benifits .why-choose-content .text-benifit h4 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.more-benifits .why-choose-content .text-benifit p,
+.reviews .card-content p {
+  margin-top: 0;
+}
+
+/* End Benifits */
+
+/* End Why Choose us */
+
+/* Start Testimonials */
+
+.testimonilas {
+  background-color: #F9FAFB;
+}
+
+.testimonilas .reviews {
+  margin-top: 40px;
+}
+
+.review-1 {
+  background-color: #EFF6FF;
+  border: 1px solid #afc7e6;
+}
+
+.review-2 {
+  background-color: #ECFDF5;
+  border: 1px solid #b2f6d6;
+}
+
+.review-3 {
+  background-color: #FAF5FF;
+  border: 1px solid #d7b9f4;
+}
+
+.space {
+  margin-inline: 10px;
+}
+
+.reviews .card-content h3 {
+  margin-bottom: 5px;
+}
+
+.card-image {
+  width: 25%;
+  margin-right: 15px;
+}
+
+.card-image img {
+  border-radius: 50%;
+}
+
+.statistics {
+  background-color: #F1F5F9;
+  border: 1px solid #d9e8f7;
+  text-align: center;
+  margin-top: 40px;
+  padding: 40px 60px;
+  border-radius: 20px;
+}
+
+.statistics .statistic span {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+/* End Testimonials */
+
+/* Start Contact */
+
+
+.contact .container {
+  width: 60%;
+}
+
+.contact .form {
+  margin-top: 40px;
+  background-color: #F9FAFB;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.contact .form label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.m-bottom {
+  margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+  width: 95%;
+  padding: 20px;
+  border: 1px solid #D1D5DC;
+  border-radius: 10px;
+  resize: none;
+  /*The inpur last name has an extra space; I don't know how to fix it. */
+}
+
+select {
+  width: 100%;
+}
+
+.submit {
+  text-align: center;
+}
+
+.submit button {
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #101828;
+  margin: 20px 0;
+}
+
+.submit p {
+  font-size: 14px;
+}
+
+/* End Contact */
+
+/* Start Footer */
+
+.footer {
+  padding: 70px 0;
+  background-color: #101828;
+}
+
+.footer a,
+.footer p {
+  color: #99A1AF;
+}
+
+.footer .footer-info h3,
+.footer .quick-links h4,
+.footer .contact-info h4,
+.footer .contact-info h5 {
+  color: #fff;
+  font-size: 20px;
+}
+
+.footer .footer-info h3 {
+  font-size: 30px;
+}
+
+.footer .footer-info ul {
+  margin-top: 40px;
+}
+
+.footer .quick-links ul li {
+  margin-bottom: 20px;
+}
+
+.footer .contact-info h5 {
+  font-size: 14px;
+}
+
+.copy-right {
+  padding-top: 40px;
+  border-top: 0.5px solid #99A1AF;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* End Footer */
