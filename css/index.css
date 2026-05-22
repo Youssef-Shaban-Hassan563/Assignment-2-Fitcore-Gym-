@@ -50,6 +50,10 @@ a {
   display: inline-block;
 }
 
+span {
+  display: inline-block;
+}
+
 ul {
   list-style: none;
 }
